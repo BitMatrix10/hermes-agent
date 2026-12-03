@@ -168,7 +168,7 @@ Every former god file is a **facade** (public entry points + the names other pac
 Long-form background: `website/docs/developer-guide/`. Workflow rules (PR/issue/review/salvage
 process) live in the `hermes-agent-dev` skill, not here.
 
-<!-- workspace-sync:begin v1 -->
+<!-- workspace-sync:begin v2 -->
 ## Workspace handoff (managed by workspace-sync, do not edit between the markers)
 Assumes this repo sits directly under the workspace root, next to `workspace-sync/`. The commands
 work in bash and PowerShell, from the main checkout or from any git worktree anywhere on disk.
@@ -177,4 +177,7 @@ work in bash and PowerShell, from the main checkout or from any git worktree any
   `## Was passiert ist`, `## Stand`, `## Naechster Schritt`, optional `## Offen/Entscheidung fuer Christoph`:
   `python "$(git rev-parse --path-format=absolute --git-common-dir)/../../workspace-sync/tools/handoff.py" new --repo auto --title "..." --body "<sections>" --commit-push`
   Then tell Christoph the same three points in chat.
+- **Open point for Christoph:** `python "$(git rev-parse --path-format=absolute --git-common-dir)/../../workspace-sync/tools/lotse.py" add --repo auto --title "..." --step "..."`
+- **Where things live (other repos, new topics):** table `## Where things live` in `workspace-sync/REPOS.md`
+  (next to this repo's main checkout). Use it instead of searching the workspace.
 <!-- workspace-sync:end -->
